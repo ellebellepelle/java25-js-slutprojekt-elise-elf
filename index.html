@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyMovie</title>
+</head>
+<body>
+    <div>
+        <h1>Välkommen till My Movie!</h1>
+        <h2>The ultimate Movie-page.</h2>
+        <p>Här hittar du allt du söker inom filmer, serier, skådisar och mycket mer.</p>
+    </div>
+    <div>
+        <h2>För att se top 10 högst rankade filmer,</h2>
+        <button id="rankadeKnapp">Klicka här!</button>
+        <div id="rankadeLista"></div>
+    </div>
+    <div>
+        <h2>För att se top 10 mest populära filmer,</h2>
+        <button id="populäraKnapp">Klicka här!</button>
+        <div id="populäraLista"></div>
+    </div>
+    <br>
+    <br>
+    <div>
+        <form id="personForm">
+            <h2>Sök på valfri skådis, regisör etc..</h2>
+            <input id="personInput" 
+                type="search" 
+                placeholder="Sök person">
+            <button type="submit">Sök</button>
+        </form>
+        <select id="personSort">
+            <option value="name-asc">Namn A-Ö</option>
+            <option value="name-desc">Namn Ö-A</option>
+            <option value="popularity-asc">Poppis stigande</option>
+            <option value="popularity-desc">Poppis fallande</option>
+        </select>
+        <div id="personLista"></div>
+    </div>
+    <br>
+    <div>
+        <form id="movieForm">
+            <h2>Sök på valfri film eller serie.</h2>
+            <input 
+            id="movieInput"
+            type="search" 
+            placeholder="Sök film eller serie">
+            <button type="submit">Sök</button>
+        </form>
+
+        <select id="movieSort">
+            <option value="title-asc">Titel A-Ö</option>
+            <option value="title-desc">Titel Ö-A</option>
+            <option value="score-asc">Poäng stigande</option>
+            <option value="score-desc">Poäng fallande</option>
+        </select>
+
+        <div id="movieSearchLista"></div>
+    </div>
+
+
+    <script type="module" src="./js/main.js" defer></script>
+</body>
+</html>
